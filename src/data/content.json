@@ -1,0 +1,310 @@
+{
+  "settings": {
+    "whatsapp": "+963981202037",
+    "instagram": "https://www.instagram.com/architect_ayham?jplx=MTQycHNuNG5qNzgwcQ==",
+    "email": "ayhmarchtict@gmail.com",
+    "fx": 15000,
+    "showSyp": true,
+    "hero_en": "",
+    "hero_ar": "",
+    "about_en": "",
+    "about_ar": ""
+  },
+  "categories": [
+    {
+      "id": "public",
+      "en": "Public & transport",
+      "ar": "مرافق عامة ونقل"
+    },
+    {
+      "id": "hospitality",
+      "en": "Hospitality",
+      "ar": "ضيافة"
+    },
+    {
+      "id": "cultural",
+      "en": "Cultural",
+      "ar": "ثقافي"
+    },
+    {
+      "id": "medical",
+      "en": "Medical",
+      "ar": "صحي"
+    },
+    {
+      "id": "museums_galleries",
+      "en": "Museums and Galleries",
+      "ar": "متاحف ومعارض"
+    },
+    {
+      "id": "residential",
+      "en": "Residential",
+      "ar": "سكني"
+    },
+    {
+      "id": "photoshop",
+      "en": "Photoshop boards",
+      "ar": "لوحات معمارية"
+    }
+  ],
+  "services": [
+    {
+      "id": "design",
+      "name_en": "Architectural design",
+      "name_ar": "التصميم المعماري",
+      "desc_en": "Concept development, massing, plans, facades and space planning.",
+      "desc_ar": "تطوير الفكرة التصميمية وتصميم الكتل والمساقط والواجهات وتنظيم الفراغات.",
+      "inc_en": "Design concept development\nMassing design\nPlan development\nFacade development\nSpace and function planning",
+      "inc_ar": "تطوير الفكرة التصميمية\nتصميم الكتل المعمارية\nتطوير المساقط الأفقية\nتطوير الواجهات\nتنظيم الفراغات والوظائف",
+      "price": null,
+      "unit_en": "",
+      "unit_ar": "",
+      "days": "",
+      "extras_en": "",
+      "extras_ar": "",
+      "faq_en": "",
+      "faq_ar": ""
+    },
+    {
+      "id": "model",
+      "name_en": "3D modeling",
+      "name_ar": "النمذجة ثلاثية الأبعاد",
+      "desc_en": "From 2D drawings to clean 3D models, ready for rendering.",
+      "desc_ar": "تحويل المخططات ثنائية الأبعاد إلى نماذج ثلاثية الأبعاد نظيفة وجاهزة للرندر.",
+      "inc_en": "2D to 3D conversion\nMassing models\nDetail and element modeling\nRender-ready model",
+      "inc_ar": "تحويل المخططات إلى 3D\nبناء الكتل المعمارية\nنمذجة التفاصيل والعناصر\nتجهيز الموديل للرندر",
+      "price": null,
+      "unit_en": "",
+      "unit_ar": "",
+      "days": "",
+      "extras_en": "",
+      "extras_ar": "",
+      "faq_en": "",
+      "faq_ar": ""
+    },
+    {
+      "id": "render",
+      "name_en": "Architectural rendering",
+      "name_ar": "الرندر المعماري",
+      "desc_en": "Exterior and interior views, in daylight and at night.",
+      "desc_ar": "مناظير خارجية وداخلية، نهارية وليلية.",
+      "inc_en": "Exterior rendering\nInterior rendering\nDaylight rendering\nNight rendering\nArchitectural visualization",
+      "inc_ar": "رندر خارجي\nرندر داخلي\nرندر نهاري\nرندر ليلي\nاظهار معماري",
+      "price": null,
+      "unit_en": "",
+      "unit_ar": "",
+      "days": "",
+      "extras_en": "",
+      "extras_ar": "",
+      "faq_en": "",
+      "faq_ar": ""
+    },
+    {
+      "id": "presentation",
+      "name_en": "Presentation boards",
+      "name_ar": "الإخراج المعماري",
+      "desc_en": "Photoshop post-production and A1/A2 boards, diagrams and concept boards.",
+      "desc_ar": "معالجة فوتوشوب وإخراج لوحات A1 وA2 ولوحات الفكرة والدياغرامات.",
+      "inc_en": "Photoshop post-production\nBoard layout\nPlans, elevations and sections\nA1 and A2 boards\nDiagrams and concept boards",
+      "inc_ar": "معالجة فوتوشوب\nإخراج اللوحات\nتنسيق المخططات والواجهات والمقاطع\nلوحات A1 وA2\nدياغرامات ولوحات الفكرة",
+      "price": null,
+      "unit_en": "",
+      "unit_ar": "",
+      "days": "",
+      "extras_en": "",
+      "extras_ar": "",
+      "faq_en": "",
+      "faq_ar": ""
+    },
+    {
+      "id": "cad",
+      "name_en": "technical drawings",
+      "name_ar": "الرسم الهندسي",
+      "desc_en": "Plans, sections and elevations in organized files.",
+      "desc_ar": "رسم المساقط والمقاطع والواجهات في ملفات منظمة.",
+      "inc_en": "Plans\nSections\nElevations\nfile organization",
+      "inc_ar": "رسم المساقط\nرسم المقاطع\nرسم الواجهات\nتنظيم ملفات 2D",
+      "price": null,
+      "unit_en": "",
+      "unit_ar": "",
+      "days": "",
+      "extras_en": "",
+      "extras_ar": "",
+      "faq_en": "",
+      "faq_ar": ""
+    },
+    {
+      "id": "development",
+      "name_en": "Project development",
+      "name_ar": "تطوير المشاريع",
+      "desc_en": "Help taking a university project from first idea to final output.",
+      "desc_ar": "مساعدة في نقل المشروع الجامعي من الفكرة الأولى حتى الإخراج النهائي.",
+      "inc_en": "Design idea study\nFunctional program\nProject organization\nVisual output",
+      "inc_ar": "دراسة الفكرة التصميمية\nتطوير البرنامج الوظيفي\nتنظيم المشروع\nالإخراج البصري",
+      "price": null,
+      "unit_en": "",
+      "unit_ar": "",
+      "days": "",
+      "extras_en": "",
+      "extras_ar": "",
+      "faq_en": "",
+      "faq_ar": ""
+    }
+  ],
+  "projects": [
+    {
+      "id": "airport",
+      "title_en": "Airport terminal",
+      "title_ar": "مبنى مطار",
+      "desc_en": "A terminal and its landside, followed from dusk into night: the long apron view, the aerial plan, the curb and the approach road.",
+      "desc_ar": "مبنى مطار ومحيطه، من الغروب إلى الليل: منظور المدرج الطويل، والمنظور الجوي، والرصيف الأمامي وطريق الوصول.",
+      "cat": "public",
+      "service": "render",
+      "software": "",
+      "images": "images/airport-dusk.webp\nimages/airport-night.webp\nimages/airport-aerial.webp\nimages/airport-curb.webp\nimages/airport-canopy.webp\nimages/airport-approach.webp"
+    },
+    {
+      "id": "hotel",
+      "title_en": "Hotel",
+      "title_ar": "فندقي",
+      "desc_en": "A stepped hotel block with deep balconies, rendered against a sunset sky.",
+      "desc_ar": "كتلة فندقية متدرجة بشرفات عميقة، بمنظور عند الغروب.",
+      "cat": "hospitality",
+      "service": "render",
+      "software": "",
+      "images": "images/hotel-sunset.webp"
+    },
+    {
+      "id": "faceted",
+      "title_en": "Modern Musuem",
+      "title_ar": "متحف عصري",
+      "desc_en": "A modern museum distinguished by its unique design and angular lines.",
+      "desc_ar": "متحف عصري يمتاز بتصميمه الفريد من نوعه وخطوطه المنكسرة.",
+      "cat": "museums_galleries",
+      "service": "render",
+      "software": "",
+      "images": "images/faceted-1.webp\nimages/faceted-2.webp\nimages/faceted-3.webp\nimages/faceted-4.webp\nimages/faceted-5.webp"
+    },
+    {
+      "id": "courtyard",
+      "title_en": "Guest House",
+      "title_ar": "دار الضيافة",
+      "desc_en": "A low-rise building wrapped in arches and carved screens, glowing at night, with a close look at the arcade.",
+      "desc_ar": "مبنى منخفض تلفّه الأقواس والمشربيات المحفورة ويتوهج ليلاً، مع نظرة قريبة على الرواق.",
+      "cat": "cultural",
+      "service": "render",
+      "software": "",
+      "images": "images/courtyard-1.webp\nimages/courtyard-2.webp\nimages/courtyard-arches.webp"
+    },
+    {
+      "id": "pavilion",
+      "title_en": "Arab Art Center",
+      "title_ar": "مبنى الفن العربي",
+      "desc_en": "A curved plan with perforated domes and a warm interior glow, seen in perspective and from above.",
+      "desc_ar": "مسقط منحنٍ بقباب مثقّبة وإضاءة داخلية دافئة، بمنظور عادي ومن الأعلى.",
+      "cat": "cultural",
+      "service": "render",
+      "software": "",
+      "images": "images/pavilion-1.webp\nimages/pavilion-2.webp\nimages/pavilion-3.webp"
+    },
+    {
+      "id": "resort-pool",
+      "title_en": "Resort pool terrace",
+      "title_ar": "شرفة مسبح منتجع",
+      "desc_en": "Daylight view of a pool deck with shade umbrellas, stone paving and loungers.",
+      "desc_ar": "منظور نهاري لسطح مسبح بمظلات وبلاط حجري ومقاعد استرخاء.",
+      "cat": "hospitality",
+      "service": "render",
+      "software": "",
+      "images": "images/resort-pool.webp"
+    },
+    {
+      "id": "pmxjkuhv9",
+      "title_en": "Mixed_Used",
+      "title_ar": "بناء سكني تجاري",
+      "desc_en": "A residential-commercial building designed with fluid lines that converge toward the pathio.",
+      "desc_ar": "بناء سكني تجاري صمم بخطوط انسيابية تصب في الباثيو.",
+      "cat": "residential",
+      "software": "",
+      "images": "images/mixed_used.jpg\nimages/mixed_used1.jpg",
+      "service": "render"
+    },
+    {
+      "id": "pmxjkyyh3",
+      "title_en": "Rural House",
+      "title_ar": "بناء ريفي",
+      "desc_en": "A rural structure designed according to all rural standards, catering to every rural need.",
+      "desc_ar": "بناء ريفي تم تصميمه على كافة المعايير الريفية التي تناسب الاحتياجات الريفية جميعها.",
+      "cat": "residential",
+      "software": "",
+      "images": "images/rural.jpg\nimages/rural1.jpg\nimages/rural2.jpg\nimages/rural3.jpg",
+      "service": "render"
+    },
+    {
+      "id": "pmxjl79q7",
+      "title_en": "Bus Station",
+      "title_ar": "محطة باصات",
+      "desc_en": "A bus station featuring a design that ensures smooth, efficient movement for both buses and passengers, characterized by a streamlined building form.",
+      "desc_ar": "محطة حافلات يمتاز تصميمه بالحركة الوظيفية المريحة للباصات والركاب وشكل البناء الانسيابي.",
+      "cat": "public",
+      "software": "",
+      "images": "images/bus.jpg\nimages/bus1.jpg\nimages/bus2.jpg\nimages/bus3.jpg\nimages/bus4.jpg",
+      "service": "render"
+    },
+    {
+      "id": "pmxjldems",
+      "title_en": "Medical Complex",
+      "title_ar": "مجمع صحي",
+      "desc_en": "A healthcare complex whose design is characterized by spacious areas and fluid movement.",
+      "desc_ar": "مجمع صحي يمتاز تصميمه بالمساحات الواسعة وانسيابية الحركة.",
+      "cat": "medical",
+      "software": "",
+      "images": "images/medical.jpg\nimages/medical1.jpg\nimages/medical2.jpg",
+      "service": "render"
+    },
+    {
+      "id": "pmxjlhkef",
+      "title_en": "Hospital",
+      "title_ar": "مشفى",
+      "desc_en": "A hospital characterized by a functional, comfortable layout and a contemporary exterior design.",
+      "desc_ar": "مشفى يمتاز بحله الوظيفي الصحيح والمريح وتصميمه الخارجي المعاصر.",
+      "cat": "medical",
+      "software": "",
+      "images": "images/hospital.jpg\nimages/hospital1.jpg",
+      "service": "render"
+    },
+    {
+      "id": "pmxjlnehn",
+      "title_en": "Galary",
+      "title_ar": "معرض",
+      "desc_en": "An exhibition space distinguished by its fluid design and organic massing, which harmonizes with the project’s natural environment.",
+      "desc_ar": "معرض يمتاز بتصميمه الانسيابي وكتلته العضوية الملائمة مع بيئة المشروع الطبيعية.",
+      "cat": "museums_galleries",
+      "software": "",
+      "images": "images/galary.jpg\nimages/galary1.jpg",
+      "service": "render"
+    },
+    {
+      "id": "pmxjlpmmk",
+      "title_en": "Photoshop Archicture Design",
+      "title_ar": " تصميم معماري",
+      "desc_en": "",
+      "desc_ar": "",
+      "cat": "photoshop",
+      "software": "",
+      "images": "images/ph.jpg\nimages/ph1.jpg\nimages/ph3.jpg\nimages/ph4.jpg\nimages/ph7.jpg\nimages/ph9.jpg\nimages/ph10.jpg\nimages/ph11.jpg\nimages/ph12.jpg\nimages/ph13.jpg\nimages/ph14.jpg\nimages/ph15.jpg\nimages/ph16.jpg\nimages/ph17.jpg\nimages/ph18.jpg",
+      "service": "render"
+    },
+    {
+      "id": "pmxjlpmqk",
+      "title_en": "Photoshop Urban Planning",
+      "title_ar": " تخطيط معماري",
+      "desc_en": "",
+      "desc_ar": "",
+      "cat": "photoshop",
+      "software": "",
+      "images": "images/ph2.jpg\nimages/ph5.jpg\nimages/ph6.jpg\nimages/ph8.jpg\nimages/ph19.jpg\nimages/ph20.jpg\nimages/ph21.jpg\n",
+      "service": "render"
+    }
+  ]
+}

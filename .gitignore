@@ -1,0 +1,8 @@
+node_modules
+dist
+.DS_Store
+
+# Resized copies are generated automatically (scripts/optimize-images.mjs)
+public/images/**/*-sm.webp
+public/images/**/*-md.webp
+public/images/**/*-lg.webp
